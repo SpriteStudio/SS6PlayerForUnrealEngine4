@@ -1,4 +1,4 @@
-### SS6Player for Unreal Engine 4
+### SS6Player for Unreal Engine
 
 - ドキュメント  
 https://github.com/SpriteStudio/SS6PlayerForUnrealEngine4/wiki
